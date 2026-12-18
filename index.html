@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jimmy's Diner</title>
+        <!-- google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Smythe&display=swap" rel="stylesheet">
+        <!-- stylesheet -->
+       <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="app"> 
+            
+            <header>
+                
+                <h1>Jimmy's Diner</h1>
+                <p>The best burgers and pizzas in town.</p>
+                
+            </header>
+            
+            <main class="main-container">
+                
+                <section class="items-container" id="items-container">
+                     
+                </section>
+                
+                <section id="order-container" class="order-container hidden">
+                   
+                </section>
+                
+                <section class="payment-modal hidden">
+                    <h2>Enter card details</h2>
+                    
+                    <form class="payment-form" id="payment-form">
+                        <input type="text" name="customerName" placeholder="Enter your name" aria-label="Enter your name" required>
+                        <input type="text" inputmode="numeric" name="cardNumber" placeholder="Enter card number" aria-label="Enter card number" maxlength="16" required>
+                        <input type="text" inputmode="numeric" name="cvvNumber" placeholder="Enter CVV" aria-label="Enter CVV" maxlength="3" required>
+                        <button type="submit">Pay</button>
+                    </form>
+                    
+                </section>
+                
+                <section class="confirmation-message hidden" id="confirmation-message">
+                    <p>Thanks, {name}! Your order is on its way!</p>
+                </section>
+            
+            </main>
+            
+            
+        </div>
+	<script src="index.js" type="module"></script>
+    </body>
+</html>
+

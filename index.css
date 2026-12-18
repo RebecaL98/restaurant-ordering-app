@@ -1,0 +1,230 @@
+/* Universal styling section*/
+* {
+  font-family: "Smythe", system-ui;  
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+} 
+
+button:focus {
+    outline: none;
+}
+
+button:focus-visible {
+    outline: 2px solid #16DB99;
+    outline-offset: 2px;
+}
+
+/* App section */
+.app {
+    max-width: 600px;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 auto;
+}
+
+/* Header section */
+header {
+    background-image: url("images/bg_img.png");
+    color: #fff;
+    height: 167px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1,
+header p {
+    padding: 2px 40px;
+}
+
+header h1 {
+    font-size: 39px;
+}
+
+header p {
+    font-size: 22px;
+}
+
+/* Main section */
+
+/* common styling */
+
+.price {
+    font-size: 20px;
+}
+
+.header-three {
+    font-size: 28px;
+}
+
+
+/* menu section */
+.main-container {
+    padding: 0px 40px;
+}
+
+.item {
+    display: flex;
+    border-bottom: 1px solid #D2D2D2;
+    padding: 60px 0px 50px 0px;
+}
+
+.items-container img {
+    width: 70px;
+    height: 70px;
+}
+
+.item-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding-left: 20px;
+    gap: 5px;
+}
+
+
+.item-details p {
+    font-size: 16px;
+    color: #8B8B8B;
+}
+
+.add-btn {
+    margin-left: auto;
+    align-self: center;
+    background: inherit;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #3c3c3c;
+    border: 1px solid #DEDEDE;
+    cursor: pointer;
+    font-size: 32px;
+    font-weight: lighter; 
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* order section */
+
+.order-container {
+    padding: 40px 0;
+}
+
+.order-container h2 {
+    text-align: center;
+    font-size: 28px;
+}
+
+.order-items {
+    border-bottom: 2px solid #393333;
+    padding: 40px 0 15px 0;
+}
+
+.order-item-details {
+    display: flex;
+    gap: 10px;
+}
+
+.order-item-details button {
+    border: none;
+    text-decoration: none;
+    background-color: inherit;
+    color: #BBBBBB;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.order-item-details span {
+    margin-left: auto;
+}
+
+.total-price {
+    padding: 10px 0 30px 0;
+    display: flex;
+}
+
+.total-price span {
+    margin-left: auto;
+}
+
+.complete-order-btn {
+    width: 100%;
+    height: 50px;
+    border-radius: 3px;
+    border: none;
+    background-color: #16DB99;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* payment form section */
+.payment-modal {
+    width: 90%;
+    max-width: 524px;
+    padding: 30px 10px 20px 10px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    box-shadow: 0 0 250px rgba(0, 0, 0, 0.5);
+}
+
+.payment-modal h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+}
+
+.payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+}
+
+.payment-form input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 3px;
+    border: 1px solid #757575;
+}
+
+.payment-form button {
+    border-radius: 3px;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #16DB99;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* confirmation message */
+
+.confirmation-message {
+    margin: 30px 0 120px 0;
+    padding: 30px 20px;
+    width: 100%;
+    background-color: #ECFDF5;
+    color: #065F46;
+    text-align: center;
+    font-size: 20px;
+}
+
+.hidden {
+    display: none;
+}
